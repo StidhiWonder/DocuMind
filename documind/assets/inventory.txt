@@ -1,0 +1,4 @@
+Northwind Lab — Inventory (synthetic example)
+The minimum stock threshold for standard printer paper is 20 boxes.
+Stock counts take place on the first Monday of each month.
+Purchasing orders require approval when the total exceeds EUR 2,000.

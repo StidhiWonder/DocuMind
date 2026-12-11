@@ -1,0 +1,5 @@
+Northwind Lab — Backup Policy (synthetic example)
+The standard backup retention period is 30 days. Daily full backups begin at 02:00 UTC.
+Monthly archives are kept for 12 months. A restore verification exercise is performed every quarter.
+The recovery time objective (RTO) is four hours; the recovery point objective (RPO) is 24 hours.
+Backup encryption uses AES-256. Only the infrastructure team can approve restore requests.

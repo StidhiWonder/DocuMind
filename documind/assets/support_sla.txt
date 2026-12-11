@@ -1,0 +1,5 @@
+Northwind Lab — Support SLA (synthetic example)
+Critical incidents (P1) have an initial response target of 15 minutes.
+High priority incidents (P2) have an initial response target of one hour.
+Support coverage is Monday through Friday, 08:00 to 18:00 UTC, with emergency on-call coverage for P1.
+The service desk records all incidents in the support portal.

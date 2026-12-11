@@ -1,0 +1,14 @@
+[
+ {"question":"What is the standard backup retention period?","filename":"backup_policy.txt","contains":"30 days"},
+ {"question":"What is the recovery time objective RTO?","filename":"backup_policy.txt","contains":"four hours"},
+ {"question":"How often is restore verification performed?","filename":"backup_policy.txt","contains":"every quarter"},
+ {"question":"How many annual leave days do employees receive?","filename":"leave_policy.txt","contains":"25 annual leave days"},
+ {"question":"Who approves leave requests?","filename":"leave_policy.txt","contains":"direct supervisor"},
+ {"question":"What is the P1 critical incident response target?","filename":"support_sla.txt","contains":"15 minutes"},
+ {"question":"What is the P2 high priority response target?","filename":"support_sla.txt","contains":"one hour"},
+ {"question":"Where are incidents recorded?","filename":"support_sla.txt","contains":"support portal"},
+ {"question":"What is the minimum stock threshold for printer paper?","filename":"inventory.txt","contains":"20 boxes"},
+ {"question":"When do purchasing orders require approval?","filename":"inventory.txt","contains":"2,000"},
+ {"question":"Ποια είναι η διάρκεια κράτησης του εξοπλισμού;","filename":"greek_policy.txt","contains":"3 ώρες"},
+ {"question":"Πού γίνεται η επιστροφή του εξοπλισμού;","filename":"greek_policy.txt","contains":"γραμματεία"}
+]

@@ -1,0 +1,4 @@
+Northwind Lab — Employee Leave (synthetic example)
+Full-time employees receive 25 annual leave days per calendar year.
+Employees submit leave requests at least 10 working days before their planned absence.
+The direct supervisor approves leave requests. Unused leave is carried forward up to 5 days.
